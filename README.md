@@ -5,7 +5,7 @@
 
 This project analyzes a sample e-commerce sales dataset using Python and Pandas.
 
-The goal of the project is to understand order behavior, customer segments, revenue distribution, and business insights.
+The goal of the project is to analyze e-commerce sales trends, evaluate customer segments, examine revenue distribution, and provide data-driven business insights
 
 ## Dataset
 
